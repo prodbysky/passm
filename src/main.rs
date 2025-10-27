@@ -7,7 +7,7 @@ use colorized::{Color, Colors};
 fn main() {
     let mut args = std::env::args();
     let mut db_file_path = dirs::home_dir().unwrap();
-    db_file_path.push(".pwdm");
+    db_file_path.push(".passm");
 
     let program_name = args.next().unwrap();
     if args.len() < 1 {
@@ -54,7 +54,7 @@ fn usage(program_name: &str) {
     println!("Usage:");
     println!("  {program_name} ([Subcommand] [Arguments])");
     println!("  Subcommands:");
-    println!("    init [i]: Initialize pwdm");
+    println!("    init [i]: Initialize passm");
     println!("    add [a] <Location> <User> <Pass> : Add a username and password pair");
     println!("    remove [r]                <Index> : Remove a username and password pair");
     println!("    list [l]                         : List all stored password and username pairs");
@@ -63,7 +63,7 @@ fn usage(program_name: &str) {
 
 fn get_db(p: &Path) -> Database {
     if !p.exists() {
-        println!("[{}]: Pwdm has not been initilized (help: do init)", "ERR".color(Colors::RedFg));
+        println!("[{}]: passm has not been initilized (help: do init)", "ERR".color(Colors::RedFg));
         exit(0);
     }
     let file = std::fs::read(p).unwrap();
@@ -89,13 +89,13 @@ fn clear(p: &Path) {
 
 fn init(p: &Path) {
     if p.exists() { 
-        println!("[{}]: Pwdm already initialized doing nothing", "WARN".color(Colors::YellowFg));
+        println!("[{}]: passm already initialized doing nothing", "WARN".color(Colors::YellowFg));
         println!("[{}]: If you want to reset and recreate the file do `reset` and then do `init` ", "INFO".color(Colors::BlueFg));
         return;
     }
     println!("[{}]: Initlializing.", "INFO".color(Colors::BlueFg));
     put_db(&Database {pairs: vec![]}, p);
-    println!("[{}]: Pwdm initialized feel free to use it :)", "INFO".color(Colors::BlueFg));
+    println!("[{}]: passm initialized feel free to use it :)", "INFO".color(Colors::BlueFg));
 }
 
 fn add(p: &Path, program_name: &str, mut args: &[String]) {

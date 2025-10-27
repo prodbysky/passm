@@ -1,6 +1,6 @@
-# pwdm - A Simple Command-Line Password Manager
+# passm - A Simple Command-Line Password Manager
 
-`pwdm` is a lightweight command-line password manager written in Rust. It allows users to store, list, add, and remove username-password pairs in a local JSON file.
+`passm` is a lightweight command-line password manager written in Rust ( uwu :3 ). It allows users to store, list, add, and remove username-password pairs in a local JSON file.
 
 **Important:** This tool is **not secure** and is intended for **educational or experimental use only**.  
 Do not use it to store real credentials or sensitive information.
@@ -10,7 +10,7 @@ Do not use it to store real credentials or sensitive information.
 ## Features
 
 - Simple CLI interface  
-- Local JSON-based password storage (`~/.pwdm`)  
+- Local JSON-based password storage (`~/.passm`)  
 - Supports the following subcommands:
   - `init` — Initialize the password database  
   - `add` — Add a new username/password pair  
@@ -23,7 +23,7 @@ Do not use it to store real credentials or sensitive information.
 ## Usage
 
 ```
-pwdm [SUBCOMMAND] [ARGS]
+passm [SUBCOMMAND] [ARGS]
 ```
 
 ### Subcommands
@@ -39,10 +39,10 @@ pwdm [SUBCOMMAND] [ARGS]
 ### Example
 
 ```
-pwdm init
-pwdm add github myuser mypassword123
-pwdm list
-pwdm remove 0
+passm init
+passm add github myuser mypassword123
+passm list
+passm remove 0
 ```
 
 ---
@@ -52,7 +52,7 @@ pwdm remove 0
 This program does not provide any real security for stored credentials. It is for learning or demonstration purposes only.
 
 **Current security issues:**
-- Passwords are stored in plain text in `~/.pwdm`
+- Passwords are stored in plain text in `~/.passm`
 - No encryption or hashing is implemented
 - No authentication or master password protection
 
