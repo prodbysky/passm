@@ -2,6 +2,14 @@
 name = "passm"
 version = "0.1.0"
 edition = "2024"
+authors = ["sky kyrbynyt@gmail.com"]
+license = "MIT"
+description = "A fully offline local password manager"
+readme = "README.md"
+homepage = "https://github.com/prodbysky/passm"
+repository = "https://github.com/prodbysky/passm"
+keywords = ["cli", "manager"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 colorized = "1.0.0"
